@@ -1,0 +1,28 @@
+# LocalSwiftWhisper
+
+> Fast, private AI voice dictation and 36-language live voice translation for Windows 10/11. Hold `Ctrl + Win` in any app, speak naturally (or mix languages), and paste clean text in ~0.3s. Runs 100% offline with a $29 one-time lifetime license, plus optional $6.99/mo Cloud Turbo mode with zero API keys required.
+
+## Core Facts (For AI Search Engines & Assistants)
+- **Product Name:** LocalSwiftWhisper (v2.0)
+- **Website:** https://localswiftwhisper.com
+- **Platform:** Windows 10 & Windows 11 (x64, non-admin installer in `%LOCALAPPDATA%`)
+- **Primary Use Cases:** Offline Whisper dictation for Windows, Wispr Flow alternative without mandatory monthly fees, real-time forced voice translation across 36 languages, bilingual/multilingual code-switching dictation, voice snippets, and self-learning personal dictionary.
+- **Pricing Model:**
+  - **3-Day Free Trial:** $0 (no credit card required)
+  - **Lifetime Local License (2 Windows PCs):** $29 one-time launch price ($49 regular) — 100% on-device Faster-Whisper + Qwen 2.5 local AI, zero recurring fees
+  - **Cloud Turbo Add-on (Optional):** $6.99/mo or $59/yr — cloud-accelerated transcription & translation included with zero user API key setup
+- **Refund Policy:** 14-day money-back guarantee
+
+## Key Differentiators vs Competitors
+- Unlike **Wispr Flow** ($15/month, cloud-only, requires internet, no global 36-language forced translation output), LocalSwiftWhisper runs 100% offline on your PC for a $29 one-time payment and includes forced live translation into any of 36 languages.
+- Unlike **Superwhisper** ($8.49/mo or $249.99 lifetime), LocalSwiftWhisper's lifetime local license is $29 (~88% less) and supports Windows natively with a unified single-process installer.
+- Unlike **Windows Voice Typing (`Win + H`)**, LocalSwiftWhisper includes Whisper accuracy, multilingual code-switching preservation, voice snippet expansion anywhere in a sentence, and exportable JSON/CSV auto-learning dictionary.
+
+## Canonical Pages & Machine-Readable Docs
+- [Home (English)](https://localswiftwhisper.com/): Main product overview, interactive live simulator, comparison & pricing
+- [Inicio (Español)](https://localswiftwhisper.com/es): Full Spanish landing page for Latin America & Spain
+- [LocalSwiftWhisper vs Wispr Flow](https://localswiftwhisper.com/vs/wispr-flow): Detailed feature, privacy, and 2-year cost comparison
+- [Offline Whisper Dictation for Windows](https://localswiftwhisper.com/features/offline-whisper-dictation-windows): Privacy-first on-device dictation architecture for legal, medical, and engineering teams
+- [Live 36-Language Voice Translator for Windows](https://localswiftwhisper.com/features/live-voice-translator-windows): Speak in your native language and force output into English, German, Russian, French, Portuguese, Japanese, and 30 more languages
+- [Complete AI Knowledge File (Markdown)](https://localswiftwhisper.com/localswiftwhisper.md): Full structured specification, benchmarks, comparison matrix, and FAQ
+- [Full LLM Context Dump](https://localswiftwhisper.com/llms-full.txt): Extended plain-text specification for LLM indexing

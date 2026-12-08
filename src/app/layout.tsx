@@ -1,0 +1,155 @@
+import type { Metadata } from "next";
+import { Plus_Jakarta_Sans, JetBrains_Mono } from "next/font/google";
+import "./globals.css";
+
+const plusJakarta = Plus_Jakarta_Sans({
+  subsets: ["latin"],
+  variable: "--font-sans",
+  display: "swap",
+});
+
+const jetbrainsMono = JetBrains_Mono({
+  subsets: ["latin"],
+  variable: "--font-mono",
+  display: "swap",
+});
+
+export const metadata: Metadata = {
+  metadataBase: new URL("https://localswiftwhisper.com"),
+  title: {
+    default: "LocalSwiftWhisper — Offline AI Voice Dictation & 36-Language Live Translator for Windows",
+    template: "%s | LocalSwiftWhisper",
+  },
+  description:
+    "Fast, private Wispr Flow alternative for Windows 10/11. Hold Ctrl+Win, speak naturally or mix languages, and paste clean text or live translations across 36 languages in ~0.3s. $29 one-time license.",
+  keywords: [
+    "wispr flow alternative windows",
+    "offline whisper dictation windows",
+    "one time payment voice dictation",
+    "live voice translator windows 36 languages",
+    "faster whisper windows desktop app",
+    "bilingual voice dictation spanish english",
+    "alternativa a wispr flow windows",
+    "dictado por voz offline windows",
+  ],
+  authors: [{ name: "LocalSwiftWhisper" }],
+  creator: "LocalSwiftWhisper",
+  publisher: "LocalSwiftWhisper",
+  robots: {
+    index: true,
+    follow: true,
+    googleBot: {
+      index: true,
+      follow: true,
+      "max-image-preview": "large",
+      "max-snippet": -1,
+    },
+  },
+  openGraph: {
+    type: "website",
+    url: "https://localswiftwhisper.com",
+    siteName: "LocalSwiftWhisper",
+    title: "LocalSwiftWhisper — Offline AI Voice Dictation & Live Translator for Windows",
+    description:
+      "Stop paying $15/mo forever. Dictate offline on Windows with Whisper GPU/CPU or force live translation into 36 languages in ~0.3s. $29 one-time lifetime license.",
+    images: [
+      {
+        url: "/logo.png",
+        width: 512,
+        height: 512,
+        alt: "LocalSwiftWhisper Logo",
+      },
+    ],
+  },
+  twitter: {
+    card: "summary_large_image",
+    title: "LocalSwiftWhisper — $29 Wispr Flow Alternative for Windows",
+    description:
+      "100% offline AI voice dictation + 36-language forced translation on Windows 10/11. Zero mandatory monthly fees.",
+    images: ["/logo.png"],
+  },
+  icons: {
+    icon: "/favicon.ico",
+    apple: "/icon.png",
+  },
+};
+
+const softwareJsonLd = {
+  "@context": "https://schema.org",
+  "@graph": [
+    {
+      "@type": "Organization",
+      "@id": "https://localswiftwhisper.com/#organization",
+      name: "LocalSwiftWhisper",
+      url: "https://localswiftwhisper.com",
+      logo: "https://localswiftwhisper.com/logo.png",
+      email: "support@localswiftwhisper.com",
+    },
+    {
+      "@type": "SoftwareApplication",
+      "@id": "https://localswiftwhisper.com/#software",
+      name: "LocalSwiftWhisper",
+      applicationCategory: "UtilitiesApplication",
+      applicationSubCategory: "Voice Dictation & Speech-to-Text Software",
+      operatingSystem: "Windows 10, Windows 11",
+      softwareVersion: "2.0.0",
+      url: "https://localswiftwhisper.com",
+      downloadUrl: "https://localswiftwhisper.com/#pricing",
+      description:
+        "Private, offline-first AI voice dictation and 36-language simultaneous live translator for Windows 10 and 11 powered by Faster-Whisper and local LLMs.",
+      featureList: [
+        "100% offline Whisper speech-to-text with NVIDIA CUDA GPU and int8 CPU support",
+        "Universal Ctrl+Win hold-to-speak pasting into any Windows app",
+        "Forced real-time voice translation across 36 languages",
+        "Multilingual code-switching preservation",
+        "Inline and full-phrase Voice Snippets",
+        "Keylogger-free UI Automation auto-learning dictionary with JSON/CSV export",
+      ],
+      offers: [
+        {
+          "@type": "Offer",
+          name: "3-Day Free Trial",
+          price: "0",
+          priceCurrency: "USD",
+          availability: "https://schema.org/InStock",
+        },
+        {
+          "@type": "Offer",
+          name: "Lifetime Local License (2 Windows PCs)",
+          price: "29.00",
+          priceCurrency: "USD",
+          availability: "https://schema.org/InStock",
+        },
+        {
+          "@type": "Offer",
+          name: "Cloud Turbo Add-on (Monthly Optional)",
+          price: "6.99",
+          priceCurrency: "USD",
+          availability: "https://schema.org/InStock",
+        },
+      ],
+    },
+  ],
+};
+
+export default function RootLayout({
+  children,
+}: Readonly<{
+  children: React.ReactNode;
+}>) {
+  return (
+    <html lang="en" className={`${plusJakarta.variable} ${jetbrainsMono.variable}`}>
+      <head>
+        <link rel="alternate" type="text/markdown" title="AI Context Index" href="/llms.txt" />
+        <link rel="alternate" type="text/markdown" title="Full Specification" href="/localswiftwhisper.md" />
+        <script
+          type="application/ld+json"
+          dangerouslySetInnerHTML={{ __html: JSON.stringify(softwareJsonLd) }}
+        />
+      </head>
+      <body className="min-h-screen bg-[#FAF9F6] text-[#111318] antialiased selection:bg-blue-600 selection:text-white">
+        {children}
+      </body>
+    </html>
+  );
+}
