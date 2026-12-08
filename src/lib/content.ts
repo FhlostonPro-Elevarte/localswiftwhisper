@@ -226,8 +226,8 @@ export const TRANSLATIONS = {
     },
     footer: {
       tagline: "Private, fast AI voice dictation & 36-language live translation for Windows.",
-      colProduct: "Product & SEO Guides",
-      colResources: "AI & Documentation",
+      colProduct: "Product",
+      colResources: "Legal & Support",
       rights: "All rights reserved.",
     },
   },
@@ -406,8 +406,8 @@ export const TRANSLATIONS = {
     },
     footer: {
       tagline: "Dictado por voz AI privado, offline y traductor en vivo en 36 idiomas para Windows.",
-      colProduct: "Producto y Guías",
-      colResources: "IAs y Documentación",
+      colProduct: "Producto",
+      colResources: "Legal y Soporte",
       rights: "Todos los derechos reservados.",
     },
   },

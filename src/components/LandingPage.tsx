@@ -10,7 +10,6 @@ import {
   ArrowRight,
   Download,
   CheckCircle2,
-  Bot,
 } from "lucide-react";
 import { Locale, SITE_CONFIG, SUPPORTED_LANGUAGES_36, TRANSLATIONS } from "@/lib/content";
 import { Navbar } from "./Navbar";
@@ -76,23 +75,23 @@ export function Footer({ locale }: { locale: Locale }) {
           </p>
           <ul className="space-y-2 text-[13px] font-medium text-zinc-600">
             <li>
-              <a href="/llms.txt" className="inline-flex items-center gap-1.5 hover:text-blue-600">
-                <Bot size={13} /> <span>/llms.txt</span>
-              </a>
+              <Link href="/privacy" className="hover:text-blue-600">
+                {locale === "es" ? "Política de Privacidad" : "Privacy Policy"}
+              </Link>
             </li>
             <li>
-              <a href="/localswiftwhisper.md" className="inline-flex items-center gap-1.5 hover:text-blue-600">
-                <Bot size={13} /> <span>/localswiftwhisper.md</span>
-              </a>
+              <Link href="/terms" className="hover:text-blue-600">
+                {locale === "es" ? "Términos de Servicio" : "Terms of Service"}
+              </Link>
             </li>
             <li>
-              <a href="/llms-full.txt" className="hover:text-blue-600">
-                /llms-full.txt
-              </a>
+              <Link href="/refund" className="hover:text-blue-600">
+                {locale === "es" ? "Política de Reembolsos" : "Refund Policy"}
+              </Link>
             </li>
             <li>
-              <a href="/sitemap.xml" className="hover:text-blue-600">
-                /sitemap.xml
+              <a href={`mailto:${SITE_CONFIG.supportEmail}`} className="hover:text-blue-600">
+                {locale === "es" ? "Contacto y Soporte" : "Contact Support"}
               </a>
             </li>
           </ul>
