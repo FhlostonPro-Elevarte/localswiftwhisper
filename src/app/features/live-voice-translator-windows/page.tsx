@@ -10,7 +10,7 @@ import { SUPPORTED_LANGUAGES_36 } from "@/lib/content";
 export const metadata: Metadata = {
   title: "Real-Time 36-Language Voice Translator & Bilingual Dictation for Windows",
   description:
-    "Speak in Spanish or English and force live translation directly into German, Russian, French, Portuguese, Japanese, or English in any Windows textbox. Works offline or in Cloud Turbo.",
+    "Speak in Spanish or English and force live translation directly into German, Russian, French, Portuguese, Japanese, or English in any Windows textbox in ~0.3s.",
   keywords: [
     "real time voice translator windows app",
     "dictate in spanish type in english windows",
@@ -64,7 +64,7 @@ export default function LiveTranslatorFeaturePage() {
               How Forced Translation beats standard Whisper
             </h2>
             <p className="text-[14.5px] leading-relaxed text-zinc-600">
-              Passing a foreign language flag directly into raw Whisper causes phonetic hallucinations when you speak Spanish or English. LocalSwiftWhisper solves this cleanly: Faster-Whisper first captures your spoken language(s) accurately with an allowed-language guard, protects proper nouns and email addresses from your dictionary, and translates the exact meaning into your chosen target language in ~0.3s.
+              Passing a foreign language flag directly into raw Whisper causes phonetic hallucinations when you speak Spanish or English. LocalSwiftWhisper solves this cleanly: Whisper Large-v3-Turbo first captures your spoken language(s) accurately with an allowed-language guard, protects proper nouns and email addresses from your dictionary, and translates the exact meaning into your chosen target language in ~0.3s.
             </p>
             <div className="flex flex-wrap gap-2">
               {SUPPORTED_LANGUAGES_36.map((l) => (

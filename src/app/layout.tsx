@@ -17,20 +17,20 @@ const jetbrainsMono = JetBrains_Mono({
 export const metadata: Metadata = {
   metadataBase: new URL("https://localswiftwhisper.com"),
   title: {
-    default: "LocalSwiftWhisper — Offline AI Voice Dictation & 36-Language Live Translator for Windows",
+    default: "LocalSwiftWhisper — Local-First AI Voice Dictation & 36-Language Translator for Windows",
     template: "%s | LocalSwiftWhisper",
   },
   description:
-    "Fast, private Wispr Flow alternative for Windows 10/11. Hold Ctrl+Win, speak naturally or mix languages, and paste clean text or live translations across 36 languages in ~0.3s. $29 one-time license.",
+    "Fast, local-first Wispr Flow alternative for Windows 10/11. Hold Ctrl+Win, dictate or translate into 36 languages in ~0.3s on any PC. $29 one-time license with zero cloud storage.",
   keywords: [
     "wispr flow alternative windows",
-    "offline whisper dictation windows",
+    "local first voice dictation windows",
     "one time payment voice dictation",
     "live voice translator windows 36 languages",
-    "faster whisper windows desktop app",
+    "byok whisper dictation windows app",
     "bilingual voice dictation spanish english",
     "alternativa a wispr flow windows",
-    "dictado por voz offline windows",
+    "dictado por voz privado windows",
   ],
   authors: [{ name: "LocalSwiftWhisper" }],
   creator: "LocalSwiftWhisper",
@@ -49,9 +49,9 @@ export const metadata: Metadata = {
     type: "website",
     url: "https://localswiftwhisper.com",
     siteName: "LocalSwiftWhisper",
-    title: "LocalSwiftWhisper — Offline AI Voice Dictation & Live Translator for Windows",
+    title: "LocalSwiftWhisper — Local-First AI Voice Dictation & Live Translator for Windows",
     description:
-      "Stop paying $15/mo forever. Dictate offline on Windows with Whisper GPU/CPU or force live translation into 36 languages in ~0.3s. $29 one-time lifetime license.",
+      "Stop paying $15/mo forever. Dictate in ~0.3s on any Windows PC or translate live into 36 languages with 100% local history & zero cloud storage. $29 one-time lifetime license.",
     images: [
       {
         url: "/logo.png",
@@ -65,7 +65,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: "LocalSwiftWhisper — $29 Wispr Flow Alternative for Windows",
     description:
-      "100% offline AI voice dictation + 36-language forced translation on Windows 10/11. Zero mandatory monthly fees.",
+      "Local-first AI voice dictation + 36-language forced translation on Windows 10/11 in ~0.3s. Zero mandatory monthly fees.",
     images: ["/logo.png"],
   },
   icons: {
@@ -92,13 +92,14 @@ const softwareJsonLd = {
       applicationCategory: "UtilitiesApplication",
       applicationSubCategory: "Voice Dictation & Speech-to-Text Software",
       operatingSystem: "Windows 10, Windows 11",
-      softwareVersion: "2.0.0",
+      softwareVersion: "2.1.0",
       url: "https://localswiftwhisper.com",
       downloadUrl: "https://localswiftwhisper.com/#pricing",
       description:
-        "Private, offline-first AI voice dictation and 36-language simultaneous live translator for Windows 10 and 11 powered by Faster-Whisper and local LLMs.",
+        "Private, local-first AI voice dictation and 36-language simultaneous live translator for Windows 10 and 11 (~0.3s speed on any PC, 100% local history and audio storage).",
       featureList: [
-        "100% offline Whisper speech-to-text with NVIDIA CUDA GPU and int8 CPU support",
+        "Local-first data privacy: history, Opus audio, dictionary, and notes stay strictly in %LOCALAPPDATA%",
+        "~0.3s instant dictation on any Windows 10/11 PC (works out-of-the-box during 3-day trial)",
         "Universal Ctrl+Win hold-to-speak pasting into any Windows app",
         "Forced real-time voice translation across 36 languages",
         "Multilingual code-switching preservation",
@@ -115,7 +116,7 @@ const softwareJsonLd = {
         },
         {
           "@type": "Offer",
-          name: "Lifetime Local License (2 Windows PCs)",
+          name: "Lifetime License (2 Windows PCs · BYOK Free Groq Key)",
           price: "29.00",
           priceCurrency: "USD",
           availability: "https://schema.org/InStock",

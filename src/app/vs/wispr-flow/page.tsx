@@ -8,14 +8,14 @@ import { FaqSection } from "@/components/FaqSection";
 import { Footer } from "@/components/LandingPage";
 
 export const metadata: Metadata = {
-  title: "LocalSwiftWhisper vs Wispr Flow (2026): Offline Windows Dictation Without Monthly Fees",
+  title: "LocalSwiftWhisper vs Wispr Flow (2026): Private Windows Dictation Without Monthly Fees",
   description:
-    "Looking for a Wispr Flow alternative for Windows with a one-time payment? Compare LocalSwiftWhisper ($29 once, 100% offline, 36-language live translation) vs Wispr Flow ($15/mo, cloud-only).",
+    "Looking for a Wispr Flow alternative for Windows with a one-time payment? Compare LocalSwiftWhisper ($29 once, local-first PC storage, 36-language live translation) vs Wispr Flow ($15/mo subscription).",
   keywords: [
     "wispr flow alternative windows",
     "wispr flow alternative one time payment",
     "wispr flow without subscription",
-    "wispr flow offline alternative",
+    "wispr flow byok alternative",
     "alternativa a wispr flow windows",
   ],
   alternates: {
@@ -37,7 +37,7 @@ export default function VsWisprFlowPage() {
             <span className="text-blue-600">LocalSwiftWhisper</span>
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-[16px] leading-relaxed text-zinc-600">
-            Wispr Flow is great—until you realize you are paying <strong>$180/year forever</strong>, uploading private voice recordings to external servers, and still missing a one-click 36-language live output translator.
+            Wispr Flow is great—until you realize you are paying <strong>$180/year forever</strong>, storing every transcript on company servers, and still missing a one-click 36-language live output translator.
           </p>
 
           <div className="mt-8 grid grid-cols-1 gap-4 text-left sm:grid-cols-3">
@@ -45,14 +45,14 @@ export default function VsWisprFlowPage() {
               <DollarSign size={20} className="text-emerald-600" />
               <h2 className="text-[16px] font-bold text-[#111318]">$29 once vs $360 over 2 years</h2>
               <p className="text-[13px] text-zinc-600">
-                Own your Windows dictation software permanently on 2 PCs instead of paying $15/mo indefinitely.
+                Own your Windows dictation software permanently on 2 PCs with your free Groq key instead of paying $15/mo forever.
               </p>
             </div>
             <div className="rounded-2xl border border-[#EAE8E3] bg-white p-5 space-y-2">
               <ShieldCheck size={20} className="text-blue-600" />
-              <h2 className="text-[16px] font-bold text-[#111318]">True 100% Offline Privacy</h2>
+              <h2 className="text-[16px] font-bold text-[#111318]">Local-First Data Ownership</h2>
               <p className="text-[13px] text-zinc-600">
-                Whisper voice recognition and local Qwen 2.5 formatting run on your hardware with zero internet needed.
+                Audio recordings, history, dictionary, and snippets stay strictly on your Windows PC—with zero user accounts or cloud database.
               </p>
             </div>
             <div className="rounded-2xl border border-[#EAE8E3] bg-white p-5 space-y-2">
@@ -92,13 +92,13 @@ export default function VsWisprFlowPage() {
               <li className="flex items-start gap-2">
                 <CheckCircle2 size={16} className="mt-0.5 text-emerald-600 shrink-0" />
                 <span>
-                  <strong>Choose LocalSwiftWhisper</strong> if you use Windows 10/11, care about keeping client/medical/code voice data on your own computer, want a $29 one-time license for 2 PCs, or need live translation across 36 languages.
+                  <strong>Choose LocalSwiftWhisper</strong> if you use Windows 10/11, care about keeping history, recordings, and dictionary data strictly on your own PC, want a $29 one-time license for 2 PCs, or need live translation across 36 languages.
                 </span>
               </li>
               <li className="flex items-start gap-2">
                 <CheckCircle2 size={16} className="mt-0.5 text-emerald-600 shrink-0" />
                 <span>
-                  <strong>Still want hosted cloud speed on a thin laptop?</strong> Add optional Cloud Turbo ($6.99/mo) whenever you want—still less than half the price of Wispr Flow.
+                  <strong>Don&apos;t want to create even a free 30-second Groq key?</strong> Add optional Cloud Turbo ($6.99/mo) anytime for zero-setup convenience—still less than half the price of Wispr Flow.
                 </span>
               </li>
             </ul>

@@ -26,12 +26,12 @@ export function CheckoutModal({ action, locale, onClose }: CheckoutModalProps) {
   const title =
     locale === "es"
       ? isTrial
-        ? "Descargar LocalSwiftWhisper v2.0 (Prueba Gratis)"
+        ? "Descargar LocalSwiftWhisper v2.1 (Prueba Gratis)"
         : action === "lifetime"
         ? "Licencia Permanente LocalSwiftWhisper — $29 USD"
         : "Complemento Cloud Turbo — $6.99/mes"
       : isTrial
-      ? "Download LocalSwiftWhisper v2.0 (3-Day Free Trial)"
+      ? "Download LocalSwiftWhisper v2.1 (3-Day Free Trial)"
       : action === "lifetime"
       ? "LocalSwiftWhisper Lifetime License — $29 USD"
       : "Cloud Turbo Add-on — $6.99/mo";
@@ -70,8 +70,8 @@ export function CheckoutModal({ action, locale, onClose }: CheckoutModalProps) {
             <span>
               {isTrial
                 ? locale === "es"
-                  ? "Instalador sin permisos de administrador (~98 MB)"
-                  : "Non-admin per-user installer (~98 MB)"
+                  ? `Instalador sin permisos de administrador (${SITE_CONFIG.installerSize})`
+                  : `Non-admin per-user installer (${SITE_CONFIG.installerSize})`
                 : locale === "es"
                 ? "Entrega instantánea de licencia + enlace de descarga"
                 : "Instant license key delivery + download link"}
@@ -84,8 +84,15 @@ export function CheckoutModal({ action, locale, onClose }: CheckoutModalProps) {
                 : "Click below to continue securely."
               : locale === "es"
               ? "El enlace directo de pasarela/descarga aún está pendiente de conectarse en variables de entorno (.env) de Vercel. Mientras tanto puedes descargar o solicitar tu acceso por soporte:"
-              : "Direct checkout/download link is ready to be wired via Vercel environment variables (.env). In the meantime, contact support or complete Polar/Lemon Squeezy setup:"}
+              : "Direct checkout/download link is ready to be wired via Vercel environment variables (.env). In the meantime, contact support or complete Polar setup:"}
           </p>
+          {isTrial && (
+            <p className="text-[11.5px] text-amber-800 bg-amber-50 border border-amber-200/80 rounded-xl px-3 py-2 leading-relaxed">
+              {locale === "es"
+                ? 'Nota Windows SmartScreen: como es un build indie sin firma de pago, Windows puede mostrar "Windows protegió su PC". Haz clic en "Más información" → "Ejecutar de todas formas".'
+                : 'Windows SmartScreen note: because this is an indie unsigned build, Windows may show "Windows protected your PC". Click "More info" → "Run anyway".'}
+            </p>
+          )}
         </div>
 
         {directUrl ? (

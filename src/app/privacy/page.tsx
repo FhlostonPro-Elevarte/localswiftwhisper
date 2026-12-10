@@ -31,17 +31,16 @@ export default function PrivacyPage() {
 
           <section className="space-y-3 text-[14.5px] leading-relaxed text-zinc-700">
             <h2 className="text-lg font-bold text-[#111318]">
-              1. 100% Offline Local Mode (Default Privacy)
+              1. Local-First Data Storage (Your PC Only)
             </h2>
             <p>
-              When using LocalSwiftWhisper in Local Mode, all voice capture, Faster-Whisper
-              speech recognition, and optional local LLM formatting run exclusively on your
-              Windows PC&apos;s GPU or CPU. Audio clips, transcripts, personal dictionary entries,
-              voice snippets, and quick notes are stored locally on your machine under{" "}
+              All dictation history, saved audio recordings (compressed OGG/Opus), personal
+              dictionary entries, voice snippets, and quick notes are stored exclusively on your
+              Windows PC inside{" "}
               <code className="rounded bg-zinc-100 px-1.5 py-0.5 font-mono text-[12.5px]">
                 %LOCALAPPDATA%\LocalSwiftWhisper
               </code>
-              .
+              . LocalSwiftWhisper does not maintain user accounts or a cloud history database.
             </p>
             <p>
               LocalSwiftWhisper contains zero dictation telemetry and does not use background
@@ -52,17 +51,19 @@ export default function PrivacyPage() {
 
           <section className="space-y-3 text-[14.5px] leading-relaxed text-zinc-700">
             <h2 className="text-lg font-bold text-[#111318]">
-              2. Optional Cloud Mode &amp; Bring-Your-Own-Key
+              2. Direct BYOK API &amp; Instant Trial / Cloud Turbo
             </h2>
             <p>
-              If you explicitly enable the optional Cloud Turbo mode or enter your own API key
-              (such as Groq or Gemini), only the short audio snippet or text required to complete
-              that dictation or translation request is transmitted over encrypted HTTPS solely
-              to process and return your result.
+              When you connect your own free Groq or Google Gemini API key (BYOK), audio clips
+              and short formatting prompts are sent directly from your PC over encrypted HTTPS to
+              your chosen provider account without touching any LocalSwiftWhisper server.
             </p>
             <p>
-              LocalSwiftWhisper does not sell user data, does not display ads, and does not use
-              your dictations to train proprietary AI models.
+              During the 3-day out-of-the-box trial (or when using the optional Cloud Turbo
+              add-on), your short dictation audio is relayed solely in memory over HTTPS through
+              our stateless Vercel API proxy for instant transcription and formatting, and is never
+              stored or logged on our servers. LocalSwiftWhisper never sells data or trains models
+              on your voice.
             </p>
           </section>
 

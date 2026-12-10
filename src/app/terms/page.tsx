@@ -40,18 +40,20 @@ export default function TermsPage() {
               <strong>2 Windows 10/11 PCs</strong> per license key.
             </p>
             <p>
-              Your lifetime license includes all Local Mode features (Whisper GPU/CPU engine,
-              36-language dictionary/forced translation, snippets, notes, and UI Automation
-              auto-learning) plus minor updates within the v2.x release cycle.
+              Your lifetime license unlocks all desktop features permanently—local SQLite/Opus
+              history, 36-language dictionary/forced translation, snippets, notes, UI Automation
+              auto-learning, and direct BYOK support (such as your own free Groq API key)—plus minor
+              updates within the v2.x release cycle.
             </p>
           </section>
 
           <section className="space-y-3 text-[14.5px] leading-relaxed text-zinc-700">
             <h2 className="text-lg font-bold text-[#111318]">2. 3-Day Free Trial</h2>
             <p>
-              LocalSwiftWhisper offers a 3-day free trial without requiring a credit card so you
-              can verify microphone compatibility, GPU/CPU speed, and application behavior on
-              your Windows system before purchasing.
+              LocalSwiftWhisper offers a 3-day free trial without requiring a credit card or API
+              key setup so you can verify microphone compatibility, ~0.3s speed, and translation
+              accuracy on your Windows system before purchasing (subject to fair-use daily trial
+              quotas).
             </p>
           </section>
 

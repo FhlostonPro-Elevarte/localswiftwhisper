@@ -6,15 +6,15 @@ import { PricingSection } from "@/components/PricingSection";
 import { Footer } from "@/components/LandingPage";
 
 export const metadata: Metadata = {
-  title: "Offline Whisper Voice Dictation Software for Windows 10 & 11",
+  title: "Private Local-First AI Voice Dictation for Windows 10 & 11 (Zero Cloud History)",
   description:
-    "Run Faster-Whisper voice-to-text 100% locally on Windows 10/11 with automatic NVIDIA CUDA GPU or int8 CPU acceleration. Zero cloud uploads, zero keyloggers, $29 one-time license.",
+    "Private Wispr Flow alternative for Windows 10/11. Store 100% of your audio clips, history, dictionary, and snippets locally on your PC while transcribing in ~0.3s via your own free Groq API key or instant Cloud Turbo. $29 one-time license.",
   keywords: [
-    "offline whisper dictation software windows 11",
-    "local ai voice to text windows nvidia gpu",
-    "private dictation software without cloud windows",
-    "faster whisper windows desktop app gui",
-    "offline dictation for lawyers doctors windows",
+    "private dictation software windows 11",
+    "local-first ai voice to text windows",
+    "wispr flow alternative without monthly fee",
+    "whisper voice dictation own api key windows",
+    "private dictation for lawyers doctors windows",
   ],
   alternates: {
     canonical: "/features/offline-whisper-dictation-windows",
@@ -25,23 +25,23 @@ export default function OfflineWhisperFeaturePage() {
   const pillars = [
     {
       icon: ShieldCheck,
-      title: "Zero Audio Leaves Your PC",
-      desc: "In Local mode, Faster-Whisper and optional Qwen 2.5 GGUF execute purely on your Windows machine. Ideal for legal briefs, clinical notes, NDA codebases, and executive comms.",
+      title: "100% Local History, Audio & Dictionary",
+      desc: "Unlike cloud suites that store every recording on company servers, your transcripts, OGG/Opus audio clips, snippets, and dictionary stay strictly in %LOCALAPPDATA% on your PC.",
     },
     {
       icon: Cpu,
-      title: "Auto-Tuned for NVIDIA GPU & CPU",
-      desc: "Detects CUDA GPUs automatically to run Whisper Turbo in float16 in fractions of a second, or quantized int8 models cleanly on laptops without a dedicated GPU.",
+      title: "~0.3s Speed on Any Laptop (No GPU Needed)",
+      desc: "Instead of forcing heavy 1.6 GB downloads or expensive NVIDIA GPUs that fail on thin laptops, LocalSwiftWhisper runs Whisper Large-v3-Turbo in ~0.3s on any Windows 10/11 PC.",
     },
     {
       icon: Lock,
-      title: "Keylogger-Free UI Automation",
-      desc: "Instead of risky global keyboard hooks, auto-learning reads only the freshly pasted edit box via Windows UIA to capture names, brands, and emails.",
+      title: "Direct BYOK Privacy & Zero Keyloggers",
+      desc: "Connect your own free Groq API key in 30 seconds so audio travels directly from your PC to your private account—plus Windows UIA auto-learning with zero keyboard hooks.",
     },
     {
       icon: FileJson,
       title: "Local Opus Archive + JSON/CSV Export",
-      desc: "Audio snippets compress ~10x smaller in OGG/Opus in %LOCALAPPDATA% with configurable 7/30/90-day auto-purge and full JSON/CSV dictionary portability.",
+      desc: "Audio clips compress ~10x smaller in OGG/Opus locally with configurable 7/30/90-day auto-purge and full JSON/CSV dictionary portability.",
     },
   ];
 
@@ -51,14 +51,14 @@ export default function OfflineWhisperFeaturePage() {
       <main className="flex-1">
         <section className="mx-auto max-w-5xl px-4 pt-14 pb-10 text-center sm:px-6">
           <span className="inline-flex items-center gap-2 rounded-full border border-emerald-200 bg-emerald-50 px-3.5 py-1 text-[12px] font-bold text-emerald-800">
-            100% On-Device Speech-to-Text · Windows 10 & 11
+            Local-First Privacy · Any Windows 10 &amp; 11 PC
           </span>
           <h1 className="mt-5 text-4xl font-black tracking-tight text-[#111318] sm:text-5xl">
-            Offline Whisper Voice Dictation for{" "}
-            <span className="text-blue-600">Privacy-First Windows Teams</span>
+            Private Local-First Voice Dictation Without{" "}
+            <span className="text-blue-600">Cloud Storage or Monthly Rent</span>
           </h1>
           <p className="mx-auto mt-4 max-w-2xl text-[16px] leading-relaxed text-zinc-600">
-            Get near-instant Faster-Whisper transcription right at your cursor in Word, Outlook, Slack, Notion, or VS Code—with zero cloud dependency and no $15/mo tax.
+            Why LocalSwiftWhisper v2.1 pairs 100% local PC data ownership with ~0.3s Whisper Turbo speed—works instantly out-of-the-box for 3 days, then runs forever for $29 one-time using your free personal Groq key (or optional $6.99/mo Cloud Turbo).
           </p>
           <div className="mt-7 flex flex-wrap justify-center gap-3">
             <a

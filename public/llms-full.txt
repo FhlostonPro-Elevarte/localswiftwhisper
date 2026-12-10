@@ -1,29 +1,28 @@
 # LocalSwiftWhisper — Full Documentation & Specification
 
 ## Summary
-LocalSwiftWhisper is a Windows desktop voice-to-text and live translation application built as a private, fast, one-time-payment alternative to cloud-only subscription dictation tools like Wispr Flow ($15/month) or high-priced lifetime tools like Superwhisper ($249.99).
+LocalSwiftWhisper is a Windows desktop voice-to-text and live translation application built as a fast, local-first, one-time-payment alternative to cloud-account subscription dictation tools like Wispr Flow ($15/month) or high-priced tools like Superwhisper ($249.99).
 
-Version: 2.0.0
+Version: 2.1.0
 Canonical URL: https://localswiftwhisper.com
 Support: support@localswiftwhisper.com
 Operating System: Windows 10 / Windows 11 (64-bit)
-Installer: Non-admin per-user setup (`%LOCALAPPDATA%\Programs\LocalSwiftWhisper`), unified single binary (`LocalSwiftWhisper.exe`, ~98 MB).
+Installer: Non-admin per-user setup (`%LOCALAPPDATA%\Programs\LocalSwiftWhisper`), lightweight setup (`LocalSwiftWhisper_Setup_2.1.0.exe`, 75.25 MB).
 
 ---
 
 ## Pricing & Licensing
 1. **3-Day Free Trial — $0**
-   - Full local dictation experience with `Ctrl + Win` shortcut
-   - No credit card required
-2. **Lifetime Local License — $29 USD (Launch Price; Regular $49 USD)**
+   - Works immediately out-of-the-box (`Ctrl + Win`) via stateless Turbo proxy — zero API keys or credit card required
+   - 100% local SQLite & Opus history storage
+2. **Lifetime License — $29 USD (Launch Price; Regular $49 USD)**
    - One-time payment, zero subscription required
    - Covers 2 Windows PCs
-   - Includes 100% offline Faster-Whisper voice recognition (Base / Small / Turbo CUDA GPU auto-tuning)
-   - Includes 1-click offline smart formatting & translation via embedded local LLM (Qwen 2.5 Instruct GGUF via llama-server with Vulkan GPU support)
+   - Guided 30-second button to connect your own free personal Groq API key (no credit card required on Groq) for unlimited ~0.3s Whisper Large-v3-Turbo dictation and 36-language translation directly from your PC
    - Includes all v2.x updates and 14-day money-back guarantee
 3. **Cloud Turbo Add-on (Optional) — $6.99/month or $59/year**
-   - Hosted ultra-fast Whisper Large v3 Turbo + high-speed LLM formatting & 36-language forced translation
-   - Zero API key management required by end users (or advanced BYOK option for Groq / Google Gemini)
+   - Managed ~0.28s Whisper Large v3 Turbo + high-speed LLM formatting & 36-language forced translation
+   - Zero API key management required at all (plug & play)
 
 ---
 
@@ -31,9 +30,9 @@ Installer: Non-admin per-user setup (`%LOCALAPPDATA%\Programs\LocalSwiftWhisper`
 1. **Universal Hold-to-Speak Shortcut (`Ctrl + Win` or customizable)**
    - Works in any active Windows textbox: Chrome, Gmail, Slack, WhatsApp Desktop, Microsoft Word, Outlook, Notion, VS Code, Cursor, Discord.
    - Preserves clipboard contents automatically after pasting.
-   - Zero-disk-before-paste pipeline: audio stays in RAM (`numpy` / in-memory Opus) and pastes text before saving history/Opus audio in background.
+   - Zero-disk-before-paste RAM pipeline: encodes OGG/Opus in memory (~13 KB), transcribes & formats in ~0.3s, pastes immediately, and persists history asynchronously.
 2. **Dual Language System (36 Languages)**
-   - **Mode A — Multilingual Code-Switching:** Select multiple spoken languages (e.g., Spanish + English + German). Speak freely mixing languages mid-sentence and each word stays in the language spoken. Includes an allowed-language guard that prevents short-audio drift into unselected languages.
+   - **Mode A — Multilingual Code-Switching:** Select multiple spoken languages (e.g., Spanish + English + German). Speak freely mixing languages mid-sentence and each word stays in the language spoken, backed by an allowed-language guard.
    - **Mode B — Forced Output Language Translation:** Speak naturally in your own language (or mixed) and force the final output into any of the 36 supported languages (e.g., English, German, Russian, French, Portuguese, Japanese, Chinese, Arabic, etc.) while protecting emails and proper nouns from your dictionary.
 3. **Voice Snippets (Full Phrase & Inline Expansion)**
    - Define short spoken triggers like `"firma profesional"` or `"my meeting link"`.
@@ -41,9 +40,9 @@ Installer: Non-admin per-user setup (`%LOCALAPPDATA%\Programs\LocalSwiftWhisper`
 4. **Pure Vocabulary Dictionary & Keylogger-Free Auto-Learning**
    - Uses Windows UI Automation (UIA) safely after pasting (zero keyboard hooks/keyloggers) to detect when you manually fix a proper noun, brand, or email (`Fhloston`, `soporte@empresa.com`) and saves it as pure vocabulary (`✨`) without overwriting normal Spanish/English words.
    - Full export/import support in JSON and CSV formats.
-5. **Scratchpad & Productivity Insights**
+5. **100% Local Data Ownership & Insights**
    - Built-in Notes view with auto-save and pinning for long-form dictation.
-   - 14-day word count, WPM speed, streak days, estimated time saved, and local Opus audio playback/retention controls.
+   - 14-day word count, WPM speed, streak days, estimated time saved, and local Opus audio playback/retention controls in `%LOCALAPPDATA%\LocalSwiftWhisper`.
 
 ---
 
@@ -56,29 +55,12 @@ Spanish (Latin America), Spanish (Spain), English, Portuguese, French, German, I
 | Feature | LocalSwiftWhisper | Wispr Flow | Superwhisper | Vowen | Windows Voice Typing |
 | :--- | :--- | :--- | :--- | :--- | :--- |
 | Windows Support | Native Windows 10/11 | Windows & Mac | Mac & Windows | Windows & Mac | Windows Built-in |
-| 100% Offline Local Mode | Yes (Faster-Whisper + Local LLM) | No (Cloud only) | Yes | Yes | Partial / Basic |
+| 100% Local History & Audio | Yes (PC-only SQLite) | No (Cloud account) | Yes | Yes | No |
+| ~0.3s on Laptops Without GPU | Yes (Whisper Turbo) | Yes (Cloud) | Needs fast GPU/Mac | Needs local hardware | Slow |
 | Pricing | $29 one-time (optional $6.99/mo Cloud) | ~$15/month ($180/yr) | $8.49/mo or $249.99 lifetime | $49 one-time | Free |
 | 2-Year Total Cost | $29 one-time | ~$360 | ~$204 – $249.99 | $49 | $0 |
 | Forced Live 36-Lang Translation | Yes (speak ES/EN, output DE/RU/FR/EN/etc.) | Transform English only | Custom prompt modes | Basic | No |
-| Bilingual Code-Switching | Yes | Yes | Partial | Partial | No |
+| Bilingual Code-Switching | Yes + Allowed-Lang Guard | Yes | Partial | Partial | No |
 | Voice Snippets (Inline + Full) | Yes | Yes | No | Limited | No |
 | Export/Import Dictionary (JSON/CSV) | Yes | No | No | No | No |
-| Non-Admin Installer | Yes (%LOCALAPPDATA%) | Yes | Standard | Standard | Built-in |
-
----
-
-## Frequently Asked Questions (FAQ)
-**Does LocalSwiftWhisper work completely offline without internet?**
-Yes. Voice recognition (Faster-Whisper) and optional smart formatting/translation (local Qwen 2.5 GGUF) run directly on your Windows CPU or NVIDIA GPU with zero internet connection and zero API keys.
-
-**How is LocalSwiftWhisper different from Wispr Flow?**
-Wispr Flow requires an active internet connection, uploads audio to external servers, and charges a recurring monthly subscription (~$15/month). LocalSwiftWhisper lets you pay $29 once for permanent offline use on 2 PCs, adds 36-language forced live translation, and only offers Cloud Turbo as an optional add-on.
-
-**Can I mix Spanish and English in the same sentence?**
-Yes. Select both languages in Settings under "Languages I speak". LocalSwiftWhisper keeps English tech terms in English and Spanish words in Spanish without unwanted translation.
-
-**How does Forced Translation work?**
-Select any target language under "Always translate output to". You speak naturally in your native language and LocalSwiftWhisper pastes the translated text directly into Outlook, WhatsApp, Slack, or Word while preserving names and email addresses from your dictionary.
-
-**Is my data private? Does it use a keylogger?**
-No keyloggers are used. Audio and SQLite history stay locally on your device in `%LOCALAPPDATA%\LocalSwiftWhisper`, with automatic Opus audio compression and configurable retention (7, 30, 90 days, or manual delete).
+| Non-Admin Installer | Yes (75.25 MB .exe) | Yes | Standard | Standard | Built-in |
