@@ -36,7 +36,7 @@ export function FaqSection({ locale }: { locale: Locale }) {
 
       <div className="divide-y divide-[#EAE8E3] rounded-3xl border border-[#EAE8E3] bg-white px-6 shadow-xs">
         {t.items.map((item, idx) => (
-          <details key={item.q} open={idx === 0} className="group py-4">
+          <details name="lsw-faq" key={item.q} open={idx === 0} className="group py-4">
             <summary className="flex w-full list-none items-center justify-between gap-4 py-1.5 text-left cursor-pointer [&::-webkit-details-marker]:hidden">
               <span className="text-[15px] font-bold text-[#111318]">{item.q}</span>
               <ChevronDown
