@@ -7,7 +7,7 @@ export const SITE_CONFIG = {
   checkoutCloudUrl: process.env.NEXT_PUBLIC_CHECKOUT_CLOUD_URL || "",
   supportEmail: process.env.NEXT_PUBLIC_SUPPORT_EMAIL || "support@localswiftwhisper.com",
   installerFilename: "LocalSwiftWhisper_Setup_2.1.0.exe",
-  installerSize: "77.89 MB",
+  installerSize: "77.87 MB",
   version: "2.1.0",
 };
 
@@ -74,7 +74,7 @@ export const TRANSLATIONS = {
         "100% Local History & Audio",
         "~0.3s Speed on Any PC",
         "36-Language Live Translation",
-        "Lightweight Setup (77.89 MB)",
+        "Lightweight Setup (77.87 MB)",
       ],
     },
     bento: {
@@ -104,14 +104,14 @@ export const TRANSLATIONS = {
           tag: "Works Mid-Sentence",
         },
         {
-          title: "Keylogger-Free Self-Learning Dictionary",
-          desc: "Fix a proper noun or email once after pasting and LocalSwiftWhisper saves it as pure vocabulary—protected against overwriting normal words. Export/import JSON & CSV anytime.",
+          title: "Keylogger-Free Dictionary & Selective Backup",
+          desc: "Fix a proper noun or email once after pasting and LocalSwiftWhisper learns it safely—protected against overwriting normal words. Selective 1-click JSON backup & restore for Dictionary, Snippets, and History.",
           tag: "Portable JSON & CSV",
         },
         {
-          title: "Instant On Install · Any Windows PC",
-          desc: "Works immediately during your 3-day trial without typing an API key. Runs Whisper Large-v3-Turbo in ~0.3s even on thin office laptops with no GPU.",
-          tag: "~0.3s Speed Everywhere",
+          title: "Instant Speed & Real Productivity Insights",
+          desc: "Works immediately during your 3-day trial (~0.3s on any laptop with no GPU). Track real spoken WPM vs. typing, hours & keystrokes saved, peak hour, and translated languages locally.",
+          tag: "~0.3s Speed · Real Insights",
         },
       ],
     },
@@ -129,7 +129,7 @@ export const TRANSLATIONS = {
         { label: "Multilingual Code-Switching", lsw: "Yes + Lang Guard", wispr: "Yes", superw: "Partial", win: "No" },
         { label: "Inline Voice Snippets", lsw: "Yes", wispr: "Yes", superw: "No", win: "No" },
         { label: "Exportable Dictionary (JSON/CSV)", lsw: "Yes", wispr: "No", superw: "No", win: "No" },
-        { label: "Non-Admin Windows Installer", lsw: "Yes (77.89 MB .exe)", wispr: "Yes", superw: "Standard", win: "Built-in" },
+        { label: "Non-Admin Windows Installer", lsw: "Yes (77.87 MB .exe)", wispr: "Yes", superw: "Standard", win: "Built-in" },
       ],
     },
     pricing: {
@@ -145,7 +145,7 @@ export const TRANSLATIONS = {
           desc: "Works immediately out of the box—no API key or credit card required. Test Ctrl + Win in your real apps.",
           badge: "Instant · Zero Setup",
           features: [
-            "Lightweight Windows 10/11 app (77.89 MB)",
+            "Lightweight Windows 10/11 app (77.87 MB)",
             "Ready to dictate & translate in 10 seconds",
             "36 languages + Code-Switching + Voice Snippets",
             "100% local history & auto-learning Dictionary",
@@ -220,8 +220,12 @@ export const TRANSLATIONS = {
           a: "Zero keyloggers. Auto-learning only inspects the active edit span briefly after pasting using official Windows UI Automation (UIA), and only saves rare proper nouns, brands, or email addresses—never common dictionary words.",
         },
         {
-          q: "Can I export my dictionary and history?",
-          a: "Yes. You can export and import your personal dictionary in both JSON and CSV formats, and export your dictation history to CSV with one click.",
+          q: "Can I back up my dictionary, snippets, and dictation history?",
+          a: "Yes. Settings includes 1-click Selective JSON Backup & Restore (choose Dictionary, Snippets, and/or History individually or all together), plus CSV export.",
+        },
+        {
+          q: "What happens if I reinstall Windows or switch to a new PC?",
+          a: "Your $29 Lifetime License covers 2 Windows PCs with cryptographic Ed25519 activation. If you reinstall Windows on the same machine, your hardware ID is recognized automatically—and if you replace your laptop, you can deactivate the old slot in 1 click from Settings.",
         },
       ],
     },
@@ -255,7 +259,7 @@ export const TRANSLATIONS = {
         "Historial y Audios 100% Locales",
         "~0.3s en Cualquier Notebook",
         "Traducción en Vivo a 36 Idiomas",
-        "Instalador Liviano (77.89 MB)",
+        "Instalador Liviano (77.87 MB)",
       ],
     },
     bento: {
@@ -285,14 +289,14 @@ export const TRANSLATIONS = {
           tag: "Expansión Tolerante",
         },
         {
-          title: "Diccionario Puro & Autoaprendizaje",
-          desc: "Si corriges un nombre propio o correo tras dictar, se guarda automáticamente como vocabulario puro sin alterar palabras normales. Exportable en JSON y CSV.",
+          title: "Diccionario Puro & Respaldo Selectivo",
+          desc: "Si corriges un nombre o correo tras dictar, aprende automáticamente sin alterar palabras normales. Respaldo y restauración selectiva en JSON (Diccionario, Snippets e Historial) en 1 clic.",
           tag: "Portabilidad JSON / CSV",
         },
         {
-          title: "Instala y Dicta en 10 Segundos (~0.3s)",
-          desc: "Funciona al instante durante tu prueba de 3 días sin pedirte ninguna clave. Corre igual de rápido en un notebook básico de oficina que en un PC gamer.",
-          tag: "Velocidad Extrema Sin GPU",
+          title: "Velocidad ~0.3s e Insights Reales",
+          desc: "Funciona al instante durante tu prueba de 3 días en cualquier notebook sin GPU. Mide tu WPM real frente al teclado, horas y teclas ahorradas, hora pico e idiomas traducidos.",
+          tag: "~0.3s Sin GPU · Insights Reales",
         },
       ],
     },
@@ -310,7 +314,7 @@ export const TRANSLATIONS = {
         { label: "Mezcla Bilingüe Fiel (ES + EN)", lsw: "Sí + Guardián", wispr: "Sí", superw: "Parcial", win: "No" },
         { label: "Snippets de Voz en Frase", lsw: "Sí", wispr: "Sí", superw: "No", win: "No" },
         { label: "Diccionario Exportable (JSON/CSV)", lsw: "Sí", wispr: "No", superw: "No", win: "No" },
-        { label: "Instalador Sin Permisos Admin", lsw: "Sí (77.89 MB .exe)", wispr: "Sí", superw: "Estándar", win: "Integrado" },
+        { label: "Instalador Sin Permisos Admin", lsw: "Sí (77.87 MB .exe)", wispr: "Sí", superw: "Estándar", win: "Integrado" },
       ],
     },
     pricing: {
@@ -326,7 +330,7 @@ export const TRANSLATIONS = {
           desc: "Funciona al instante al abrir la app — sin tarjeta y sin configurar nada. Prueba Ctrl + Win en tus apps reales.",
           badge: "Listo al Instalar",
           features: [
-            "Instalador liviano para Windows 10/11 (77.89 MB)",
+            "Instalador liviano para Windows 10/11 (77.87 MB)",
             "Dicta y traduce en 36 idiomas en ~0.3s sin setup",
             "Snippets de voz y bloc de Notas rápidas",
             "Historial y diccionario autoaprendido 100% local",
@@ -401,8 +405,12 @@ export const TRANSLATIONS = {
           a: "No. Jamás registra tus teclas globales. Solo lee brevemente el campo recién pegado mediante Windows UI Automation oficial para detectar si corregiste un nombre propio o correo, protegiendo las palabras normales.",
         },
         {
-          q: "¿Puedo respaldar mi diccionario e historial?",
-          a: "Sí, puedes exportar e importar tu diccionario completo en archivos JSON y CSV con 1 clic.",
+          q: "¿Puedo respaldar mi diccionario, snippets e historial?",
+          a: "Sí. En Configuración tienes Respaldo Selectivo en JSON (eliges exportar o importar Diccionario, Snippets y/o Historial juntos o por separado en 1 clic), además de exportación en CSV.",
+        },
+        {
+          q: "¿Qué pasa si reinstalo Windows o cambio de computador?",
+          a: "Tu Licencia Permanente de $29 cubre 2 PCs Windows con activación criptográfica Ed25519. Si reinstalas Windows en el mismo equipo, el sistema reconoce tu PC automáticamente sin consumir otro cupo; y si cambias de computador, puedes liberar tu cupo en 1 clic desde Configuración.",
         },
       ],
     },

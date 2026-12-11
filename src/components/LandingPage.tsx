@@ -58,7 +58,7 @@ export function Footer({ locale }: { locale: Locale }) {
             </li>
             <li>
               <Link href="/features/offline-whisper-dictation-windows" className="hover:text-blue-600">
-                Offline Whisper Dictation (Windows 11)
+                Local-First AI Dictation (Windows 11)
               </Link>
             </li>
             <li>

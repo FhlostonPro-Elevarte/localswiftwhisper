@@ -1,12 +1,9 @@
-"use client";
-
-import React, { useState } from "react";
+import React from "react";
 import { ChevronDown } from "lucide-react";
 import { Locale, TRANSLATIONS } from "@/lib/content";
 
 export function FaqSection({ locale }: { locale: Locale }) {
   const t = TRANSLATIONS[locale].faq;
-  const [openIdx, setOpenIdx] = useState<number | null>(0);
 
   const faqJsonLd = {
     "@context": "https://schema.org",
@@ -38,31 +35,20 @@ export function FaqSection({ locale }: { locale: Locale }) {
       </div>
 
       <div className="divide-y divide-[#EAE8E3] rounded-3xl border border-[#EAE8E3] bg-white px-6 shadow-xs">
-        {t.items.map((item, idx) => {
-          const isOpen = openIdx === idx;
-          return (
-            <div key={item.q} className="py-4">
-              <button
-                type="button"
-                onClick={() => setOpenIdx(isOpen ? null : idx)}
-                className="flex w-full items-center justify-between gap-4 py-1.5 text-left cursor-pointer"
-              >
-                <span className="text-[15px] font-bold text-[#111318]">{item.q}</span>
-                <ChevronDown
-                  size={18}
-                  className={`shrink-0 text-zinc-400 transition-transform ${
-                    isOpen ? "rotate-180 text-blue-600" : ""
-                  }`}
-                />
-              </button>
-              {isOpen && (
-                <p className="mt-2 pb-1 text-[14px] leading-relaxed text-zinc-600">
-                  {item.a}
-                </p>
-              )}
-            </div>
-          );
-        })}
+        {t.items.map((item, idx) => (
+          <details key={item.q} open={idx === 0} className="group py-4">
+            <summary className="flex w-full list-none items-center justify-between gap-4 py-1.5 text-left cursor-pointer [&::-webkit-details-marker]:hidden">
+              <span className="text-[15px] font-bold text-[#111318]">{item.q}</span>
+              <ChevronDown
+                size={18}
+                className="shrink-0 text-zinc-400 transition-transform group-open:rotate-180 group-open:text-blue-600"
+              />
+            </summary>
+            <p className="mt-2 pb-1 text-[14px] leading-relaxed text-zinc-600">
+              {item.a}
+            </p>
+          </details>
+        ))}
       </div>
     </section>
   );

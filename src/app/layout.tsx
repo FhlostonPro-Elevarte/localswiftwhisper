@@ -54,10 +54,10 @@ export const metadata: Metadata = {
       "Stop paying $15/mo forever. Dictate in ~0.3s on any Windows PC or translate live into 36 languages with 100% local history & zero cloud storage. $29 one-time lifetime license.",
     images: [
       {
-        url: "/logo.png",
-        width: 512,
-        height: 512,
-        alt: "LocalSwiftWhisper Logo",
+        url: "/og-image.png",
+        width: 1200,
+        height: 630,
+        alt: "LocalSwiftWhisper — Local-First AI Voice Dictation for Windows",
       },
     ],
   },
@@ -66,7 +66,7 @@ export const metadata: Metadata = {
     title: "LocalSwiftWhisper — $29 Wispr Flow Alternative for Windows",
     description:
       "Local-first AI voice dictation + 36-language forced translation on Windows 10/11 in ~0.3s. Zero mandatory monthly fees.",
-    images: ["/logo.png"],
+    images: ["/og-image.png"],
   },
   icons: {
     icon: "/favicon.ico",
@@ -84,6 +84,14 @@ const softwareJsonLd = {
       url: "https://localswiftwhisper.com",
       logo: "https://localswiftwhisper.com/logo.png",
       email: "support@localswiftwhisper.com",
+      sameAs: ["https://github.com/FhlostonPro-Elevarte/localswiftwhisper"],
+    },
+    {
+      "@type": "WebSite",
+      "@id": "https://localswiftwhisper.com/#website",
+      url: "https://localswiftwhisper.com",
+      name: "LocalSwiftWhisper",
+      inLanguage: ["en", "es"],
     },
     {
       "@type": "SoftwareApplication",
@@ -93,6 +101,8 @@ const softwareJsonLd = {
       applicationSubCategory: "Voice Dictation & Speech-to-Text Software",
       operatingSystem: "Windows 10, Windows 11",
       softwareVersion: "2.1.0",
+      fileSize: "77.87MB",
+      image: "https://localswiftwhisper.com/og-image.png",
       url: "https://localswiftwhisper.com",
       downloadUrl: "https://localswiftwhisper.com/#pricing",
       description:
@@ -105,6 +115,9 @@ const softwareJsonLd = {
         "Multilingual code-switching preservation",
         "Inline and full-phrase Voice Snippets",
         "Keylogger-free UI Automation auto-learning dictionary with JSON/CSV export",
+        "Real-time Productivity Insights (real WPM vs 40 WPM typing, hours saved, keystrokes saved, peak hour, translated language flags)",
+        "1-click selective JSON backup & restore for Dictionary, Snippets, and History",
+        "Portable 2-PC Ed25519 license with automatic reinstall recognition and 1-click PC deactivation",
       ],
       offers: [
         {

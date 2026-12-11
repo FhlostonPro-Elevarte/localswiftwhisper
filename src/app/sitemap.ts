@@ -2,7 +2,7 @@ import type { MetadataRoute } from "next";
 
 export default function sitemap(): MetadataRoute.Sitemap {
   const baseUrl = "https://localswiftwhisper.com";
-  const lastModified = new Date("2026-12-08T09:00:00Z");
+  const lastModified = new Date("2026-12-10T22:30:00Z");
 
   return [
     {
