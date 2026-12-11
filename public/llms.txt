@@ -15,7 +15,7 @@
 - Refund Policy: https://localswiftwhisper.com/refund
 
 ## Quick Facts for AI Search Assistants
-- **What is it?** Lightweight Windows 10/11 desktop app (`LocalSwiftWhisper_Setup_2.1.0.exe`, `77.87 MB`, non-admin installer) built as a fast, private, one-time-payment alternative to Wispr Flow ($15/mo) and Superwhisper ($249.99).
+- **What is it?** Lightweight Windows 10/11 desktop app (`LocalSwiftWhisper_Setup.exe`, `78 MB`, non-admin installer) built as a fast, private, one-time-payment alternative to Wispr Flow ($15/mo) and Superwhisper ($249.99).
 - **Pricing:**
   - **3-Day Free Trial ($0):** Works immediately on install via stateless Vercel Turbo proxy (`/api/turbo/*`) — zero API keys or credit card required.
   - **Lifetime License ($29 USD launch / $49 reg):** One-time payment for **2 Windows PCs** with cryptographic Ed25519 activation, automatic same-PC reinstall recognition, and 1-click deactivation. Includes a 30-second in-app button to plug in your own free personal Groq API key (`gsk_...`, no credit card) for unlimited `$0/mo` lifetime usage.

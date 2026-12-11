@@ -82,9 +82,13 @@ export function CheckoutModal({ action, locale, onClose }: CheckoutModalProps) {
               ? locale === "es"
                 ? "Haz clic abajo para continuar de forma segura."
                 : "Click below to continue securely."
+              : action === "cloud"
+              ? locale === "es"
+                ? "El complemento mensual Cloud Turbo se habilitará muy pronto. Hoy puedes empezar de inmediato con la Licencia Permanente de $29 (clave Groq gratis, $0/mes) o pedir aviso de acceso anticipado:"
+                : "Cloud Turbo monthly add-on is opening soon. Start right now with the $29 Lifetime License (free Groq key, $0/mo) or join the early access list:"
               : locale === "es"
-              ? "El enlace directo de pasarela/descarga aún está pendiente de conectarse en variables de entorno (.env) de Vercel. Mientras tanto puedes descargar o solicitar tu acceso por soporte:"
-              : "Direct checkout/download link is ready to be wired via Vercel environment variables (.env). In the meantime, contact support or complete Polar setup:"}
+              ? "El acceso directo se está actualizando en este momento. Puedes escribirnos por soporte para recibir tu enlace al instante:"
+              : "Direct checkout/download access is currently updating. Contact support to receive your instant link right away:"}
           </p>
           {isTrial && (
             <p className="text-[11.5px] text-amber-800 bg-amber-50 border border-amber-200/80 rounded-xl px-3 py-2 leading-relaxed">
@@ -114,15 +118,27 @@ export function CheckoutModal({ action, locale, onClose }: CheckoutModalProps) {
         ) : (
           <div className="space-y-2">
             <a
-              href={`mailto:${SITE_CONFIG.supportEmail}?subject=${encodeURIComponent(title)}`}
+              href={`mailto:${SITE_CONFIG.supportEmail}?subject=${encodeURIComponent(
+                action === "cloud" ? `Early Access - ${title}` : title
+              )}`}
               className="flex w-full items-center justify-center gap-2 rounded-xl bg-[#111318] px-4 py-3 text-[13px] font-bold text-white hover:bg-zinc-800"
             >
               <Mail size={15} />
-              <span>{SITE_CONFIG.supportEmail}</span>
+              <span>
+                {action === "cloud"
+                  ? locale === "es"
+                    ? "Avísame cuando esté disponible"
+                    : "Join Early Access"
+                  : SITE_CONFIG.supportEmail}
+              </span>
             </a>
-            <p className="text-center font-mono text-[11px] text-zinc-400">
-              env: {isTrial ? "NEXT_PUBLIC_DOWNLOAD_URL" : action === "lifetime" ? "NEXT_PUBLIC_CHECKOUT_LIFETIME_URL" : "NEXT_PUBLIC_CHECKOUT_CLOUD_URL"}
-            </p>
+            {action === "cloud" && (
+              <p className="text-center text-[11.5px] text-zinc-500">
+                {locale === "es"
+                  ? "Disponible ahora: Licencia Permanente ($29 pago único)"
+                  : "Available right now: Lifetime License ($29 one-time)"}
+              </p>
+            )}
           </div>
         )}
       </div>

@@ -7,7 +7,7 @@ Version: 2.1.0
 Canonical URL: https://localswiftwhisper.com
 Support: support@localswiftwhisper.com
 Operating System: Windows 10 / Windows 11 (64-bit)
-Installer: Non-admin per-user setup (`%LOCALAPPDATA%\Programs\LocalSwiftWhisper`), lightweight setup (`LocalSwiftWhisper_Setup_2.1.0.exe`, 77.87 MB).
+Installer: Non-admin per-user setup (`%LOCALAPPDATA%\Programs\LocalSwiftWhisper`), lightweight setup (`LocalSwiftWhisper_Setup.exe`, 78 MB).
 
 ---
 
@@ -73,4 +73,4 @@ Spanish (Latin America), Spanish (Spain), English, Portuguese, French, German, I
 | Bilingual Code-Switching | Yes + Allowed-Lang Guard | Yes | Partial | Partial | No |
 | Voice Snippets (Inline + Full) | Yes | Yes | No | Limited | No |
 | Selective JSON Backup (Dict/Snippets/History) | Yes | No | No | No | No |
-| Non-Admin Installer | Yes (77.87 MB .exe) | Yes | Standard | Standard | Built-in |
+| Non-Admin Installer | Yes (78 MB .exe) | Yes | Standard | Standard | Built-in |

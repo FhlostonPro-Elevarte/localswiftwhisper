@@ -4,7 +4,7 @@ description: Fast, local-first Wispr Flow alternative for Windows. Hold Ctrl+Win
 url: https://localswiftwhisper.com
 category: Desktop Productivity / AI Speech-to-Text / Voice Dictation Software
 platform: Windows 10, Windows 11 (x64)
-installer: LocalSwiftWhisper_Setup_2.1.0.exe (77.87 MB, non-admin per-user setup)
+installer: LocalSwiftWhisper_Setup.exe (78 MB, non-admin per-user setup)
 pricing_one_time: $29 USD (Launch, 2 Windows PCs) / $49 USD (Regular)
 pricing_cloud_optional: $6.99 USD/month or $59 USD/year
 trial: 3-day free trial (instant out-of-the-box, no credit card, no API key required)

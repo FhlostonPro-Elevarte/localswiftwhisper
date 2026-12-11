@@ -6,8 +6,8 @@ export const SITE_CONFIG = {
   checkoutLifetimeUrl: process.env.NEXT_PUBLIC_CHECKOUT_LIFETIME_URL || "",
   checkoutCloudUrl: process.env.NEXT_PUBLIC_CHECKOUT_CLOUD_URL || "",
   supportEmail: process.env.NEXT_PUBLIC_SUPPORT_EMAIL || "support@localswiftwhisper.com",
-  installerFilename: "LocalSwiftWhisper_Setup_2.1.0.exe",
-  installerSize: "77.87 MB",
+  installerFilename: "LocalSwiftWhisper_Setup.exe",
+  installerSize: "78 MB",
   version: "2.1.0",
 };
 
@@ -74,7 +74,7 @@ export const TRANSLATIONS = {
         "100% Local History & Audio",
         "~0.3s Speed on Any PC",
         "36-Language Live Translation",
-        "Lightweight Setup (77.87 MB)",
+        "Lightweight Setup (78 MB)",
       ],
     },
     bento: {
@@ -129,7 +129,7 @@ export const TRANSLATIONS = {
         { label: "Multilingual Code-Switching", lsw: "Yes + Lang Guard", wispr: "Yes", superw: "Partial", win: "No" },
         { label: "Inline Voice Snippets", lsw: "Yes", wispr: "Yes", superw: "No", win: "No" },
         { label: "Exportable Dictionary (JSON/CSV)", lsw: "Yes", wispr: "No", superw: "No", win: "No" },
-        { label: "Non-Admin Windows Installer", lsw: "Yes (77.87 MB .exe)", wispr: "Yes", superw: "Standard", win: "Built-in" },
+        { label: "Non-Admin Windows Installer", lsw: "Yes (78 MB .exe)", wispr: "Yes", superw: "Standard", win: "Built-in" },
       ],
     },
     pricing: {
@@ -145,7 +145,7 @@ export const TRANSLATIONS = {
           desc: "Works immediately out of the box—no API key or credit card required. Test Ctrl + Win in your real apps.",
           badge: "Instant · Zero Setup",
           features: [
-            "Lightweight Windows 10/11 app (77.87 MB)",
+            "Lightweight Windows 10/11 app (78 MB)",
             "Ready to dictate & translate in 10 seconds",
             "36 languages + Code-Switching + Voice Snippets",
             "100% local history & auto-learning Dictionary",
@@ -259,7 +259,7 @@ export const TRANSLATIONS = {
         "Historial y Audios 100% Locales",
         "~0.3s en Cualquier Notebook",
         "Traducción en Vivo a 36 Idiomas",
-        "Instalador Liviano (77.87 MB)",
+        "Instalador Liviano (78 MB)",
       ],
     },
     bento: {
@@ -314,7 +314,7 @@ export const TRANSLATIONS = {
         { label: "Mezcla Bilingüe Fiel (ES + EN)", lsw: "Sí + Guardián", wispr: "Sí", superw: "Parcial", win: "No" },
         { label: "Snippets de Voz en Frase", lsw: "Sí", wispr: "Sí", superw: "No", win: "No" },
         { label: "Diccionario Exportable (JSON/CSV)", lsw: "Sí", wispr: "No", superw: "No", win: "No" },
-        { label: "Instalador Sin Permisos Admin", lsw: "Sí (77.87 MB .exe)", wispr: "Sí", superw: "Estándar", win: "Integrado" },
+        { label: "Instalador Sin Permisos Admin", lsw: "Sí (78 MB .exe)", wispr: "Sí", superw: "Estándar", win: "Integrado" },
       ],
     },
     pricing: {
@@ -330,7 +330,7 @@ export const TRANSLATIONS = {
           desc: "Funciona al instante al abrir la app — sin tarjeta y sin configurar nada. Prueba Ctrl + Win en tus apps reales.",
           badge: "Listo al Instalar",
           features: [
-            "Instalador liviano para Windows 10/11 (77.87 MB)",
+            "Instalador liviano para Windows 10/11 (78 MB)",
             "Dicta y traduce en 36 idiomas en ~0.3s sin setup",
             "Snippets de voz y bloc de Notas rápidas",
             "Historial y diccionario autoaprendido 100% local",
